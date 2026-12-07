@@ -18,7 +18,7 @@ Parts are positioned to the agreed plan, with the mains input, transformer, bulk
 
 ## Checks
 
-KiCad confirms the board loads, the parts are where the plan puts them, and the pads match the schematic's connections (0 DRC errors). Routing, creepage review, thermal and EMC were **not done**.
+KiCad confirms the board loads, the parts are where the plan puts them, and the pads match the schematic's connections (DRC is not meaningful until the board is routed). Routing, creepage review, thermal and EMC were **not done**.
 
 ## Status
 

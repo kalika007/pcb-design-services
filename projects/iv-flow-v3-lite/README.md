@@ -15,11 +15,13 @@ A low-cost, battery-powered drop counter: an infrared emitter and phototransisto
 
 Before any routing we drew the board to scale: front (user side) and back, with the display, button, battery, antenna keep-out, charger, USB-C and buzzer placed and approved. The layout follows this drawing.
 
+*Internal draft drawing, kept as shown.*
+
 ![Concept outline](images/concept-outline.png)
 
 ## The routed board
 
-Front (display side), then back (components).
+Front (display side), then back (components). The display, button, LEDs and buzzer are hand-fitted parts and are not drawn in these renders.
 
 ![Front](images/render-top.png)
 ![Back](images/render-bottom.png)
@@ -28,7 +30,7 @@ Front (display side), then back (components).
 
 - **DRC (KiCad 10, run 7 Dec 2026): 0 errors, 0 unconnected items.** 8 warnings: 5 silkscreen close to the board edge, 3 library-footprint copies that differ from the stock library.
 - The schematic and layout connections match (netlist comparison), per the project record of 19 Nov 2026.
-- A manufacturability review against the assembler's published limits was run on the design files.
+- A manufacturability review against the assembler's published limits was run on the design files (report available on request).
 
 ## Status
 
