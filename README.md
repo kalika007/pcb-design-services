@@ -3,7 +3,7 @@
 **Schematic, PCB layout, BOM and manufacturing files for your electronics product, designed in KiCad, with ERC/DRC and manufacturability checks run before hand-over.**
 I am an independent designer based in India, open to clients worldwide.
 
-**Contact:** kumarkalika007@gmail.com. Send a short description of your product (what it does, size, power source, quantity, budget). I reply with questions and a scoped quote.
+**Contact:** kumarkalika007@gmail.com | **WhatsApp:** +91 84347 46334. Send a short description of your product (what it does, size, power source, quantity, budget). I reply with questions and a scoped quote.
 
 ---
 
