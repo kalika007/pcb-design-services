@@ -17,7 +17,7 @@ Ordered by how much of the design is finished. "Built" means a physical board wa
 | [IV Flow v3 Lite](projects/iv-flow-v3-lite/) | 2 | 35 x 75 mm | Battery-powered Wi-Fi/Bluetooth optical drip counter with display and USB-C charging; layout planned from a to-scale drawing | Layout complete, DRC 0 errors | No |
 | [55 W mains power supply](projects/power-supply-55w/) | 2 | 65 x 80 mm | Offline LED supply, parts placement | **Work in progress:** placed, not routed | No |
 
-These are my own design examples. No client references are listed yet. Schematics are not published on this page.
+These are my own design examples. No client references are listed yet. Sample schematics are included for the IV Flow and the 55 W supply (see each project page).
 
 ## What you receive
 

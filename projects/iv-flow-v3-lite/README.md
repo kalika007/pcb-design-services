@@ -15,8 +15,6 @@ A low-cost, battery-powered drop counter: an infrared emitter and phototransisto
 
 Before any routing we drew the board to scale: front (user side) and back, with the display, button, battery, antenna keep-out, charger, USB-C and buzzer placed and approved. The layout follows this drawing.
 
-*Internal draft drawing, kept as shown.*
-
 ![Concept outline](images/concept-outline.png)
 
 ## The routed board
@@ -25,6 +23,12 @@ Front (display side), then back (components). The display, button, LEDs and buzz
 
 ![Front](images/render-top.png)
 ![Back](images/render-bottom.png)
+
+## Schematic (sample)
+
+[Full schematic, PDF](schematic/iv-flow-v3-lite-schematic.pdf). Four blocks: power and charging, wireless microcontroller, user interface, and the optical drop detector.
+
+![Schematic](schematic/preview.png)
 
 ## Checks (design files)
 

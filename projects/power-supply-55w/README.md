@@ -16,6 +16,12 @@ Parts are positioned to the agreed plan, with the mains input, transformer, bulk
 
 ![Top](images/render-top.png)
 
+## Schematic (sample)
+
+[Full schematic, PDF](schematic/power-supply-55w-schematic.pdf). Input protection and filter, primary power stage, isolated secondary with voltage and current feedback. Values come from calculation and simulation; the notes on the sheet state it is not bench-tested.
+
+![Schematic](schematic/preview.png)
+
 ## Checks
 
 KiCad confirms the board loads, the parts are where the plan puts them, and the pads match the schematic's connections (DRC is not meaningful until the board is routed). Routing, creepage review, thermal and EMC were **not done**.
