@@ -9,15 +9,13 @@ I am an independent designer based in India, open to clients worldwide.
 
 ## Projects shown here
 
-Ordered by how much of the design is finished. "Built" means a physical board was manufactured and tested.
+| Project | Layers | Size | Brief |
+|---|---|---|---|
+| [AS7058 adaptor module](projects/as7058-adaptor/) | 6 | 21.7 x 20.5 mm | A 0.4 mm pitch chip-scale biosensor fanned out to 42 castellated pins, supplied as a 12-up panel |
+| [IV Flow v3 Lite](projects/iv-flow-v3-lite/) | 2 | 35 x 75 mm | Battery-powered Wi-Fi/Bluetooth optical drip counter with display and USB-C charging |
+| [55 W mains power supply](projects/power-supply-55w/) | 2 | 65 x 80 mm | 36 V LED power supply for 150-280 V AC input |
 
-| Project | Layers | Size | What it shows | Design status | Built? |
-|---|---|---|---|---|---|
-| [AS7058 adaptor module](projects/as7058-adaptor/) | 6 | 21.7 x 20.5 mm | A 0.4 mm pitch chip-scale package fanned out to 42 castellated pins; 12-up panel | Layout and panel complete, DRC clean; fabricator confirmation of fine vias pending | No |
-| [IV Flow v3 Lite](projects/iv-flow-v3-lite/) | 2 | 35 x 75 mm | Battery-powered Wi-Fi/Bluetooth optical drip counter with display and USB-C charging; layout planned from a to-scale drawing | Layout complete, DRC 0 errors | No |
-| [55 W mains power supply](projects/power-supply-55w/) | 2 | 65 x 80 mm | Offline LED supply, parts placement | **Work in progress:** placed, not routed | No |
-
-These are my own design examples. No client references are listed yet. Sample schematics are included for the IV Flow and the 55 W supply (see each project page).
+Each project page gives the layout renders, a sample schematic where shown, the checks run and the current status.
 
 ## What you receive
 
@@ -29,8 +27,7 @@ These are my own design examples. No client references are listed yet. Sample sc
 | BOM | Part numbers with ratings and sources: **LCSC, Mouser and DigiKey**, with alternates where stock is low |
 | Checks | KiCad ERC (schematic) and DRC (layout) reports; a manufacturability (DFM) review against your fabricator's published limits |
 | Simulation | ngspice simulation of critical circuits (power, filters, sensing); results explained |
-| Notes | Design notes recording why each choice was made |
-| Firmware (on request) | Firmware for the same board; no firmware example is shown here yet |
+| Design notes | Why each choice was made, so the design can be followed and maintained |
 
 Every figure in a deliverable is labelled as read from a datasheet, calculated, simulated, or an estimate not yet checked.
 
@@ -52,10 +49,13 @@ Every figure in a deliverable is labelled as read from a datasheet, calculated, 
 
 Pricing and turnaround are quoted per project after the brief.
 
-## What I do not do
+## Additional services
 
-- No certification (EMC, safety, medical) and no bench testing, unless agreed separately.
-- Manufacturing and board ordering only if arranged; the default deliverable is the design files.
+- **EMI / EMC pre-compliance and certification:** I can arrange testing and certification through trusted test labs, and prepare the design for them.
+- **Product testing:** functional and environmental testing through the same network.
+- **Firmware development:** firmware for the same board, so hardware and software come from one person.
+- **Documentation:** design documentation prepared to the guidelines or standards you name, or to your own request.
+- **Prototype ordering:** fabrication and assembly of the boards, arranged on request. The default deliverable is the design files.
 
 ## Glossary
 
