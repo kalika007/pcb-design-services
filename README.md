@@ -11,7 +11,7 @@ I am an independent designer based in India, open to clients worldwide.
 
 | Project | Layers | Size | Brief |
 |---|---|---|---|
-| [AS7058 adaptor module](projects/as7058-adaptor/) | 6 | 21.7 x 20.5 mm | A 0.4 mm pitch chip-scale biosensor fanned out to 42 castellated pins, supplied as a 12-up panel |
+| [AS7058 adaptor module](projects/as7058-adaptor/) | 6 | 21.7 x 20.5 mm | A 0.4 mm pitch chip-scale biosensor fanned out to 42 castellated pins, laid out as a 12-up panel |
 | [IV Flow v3 Lite](projects/iv-flow-v3-lite/) | 2 | 35 x 75 mm | Battery-powered Wi-Fi/Bluetooth optical drip counter with display and USB-C charging |
 | [55 W mains power supply](projects/power-supply-55w/) | 2 | 65 x 80 mm | 36 V LED power supply for 150-280 V AC input |
 
