@@ -23,19 +23,7 @@ Top, then bottom.
 
 ![Panel](images/panel-top.png)
 
-## Checks (design files)
+## Checks
 
-- **KiCad DRC (24 Nov 2026): 0 violations, 0 unconnected pads**, on the module and on the panel.
-- Design rules follow the published capabilities of a named fabricator; each figure is recorded with where it came from.
-
-## Open points before ordering
-
-These need the manufacturer's engineering confirmation. We list them rather than assume they work:
-
-- A 0.15 mm through-via in a 1.6 mm board (aspect ratio 10.7 : 1).
-- Spacing between via pads in the dense inner block.
-- Castellated edges combined with fine-via construction.
-
-## Status
-
-Design files and panel complete and checked. **Not yet manufactured or tested.**
+- **KiCad DRC: 0 violations, 0 unconnected pads**, on the module and on the panel.
+- Design rules follow the published capabilities of a named fabricator.

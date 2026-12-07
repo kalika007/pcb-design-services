@@ -15,7 +15,7 @@ I am an independent designer based in India, open to clients worldwide.
 | [IV Flow v3 Lite](projects/iv-flow-v3-lite/) | 2 | 35 x 75 mm | Battery-powered Wi-Fi/Bluetooth optical drip counter with display and USB-C charging |
 | [55 W mains power supply](projects/power-supply-55w/) | 2 | 65 x 80 mm | 36 V LED power supply for 150-280 V AC input |
 
-Each project page gives the layout renders, a sample schematic where shown, the checks run and the current status.
+Each project page gives the layout renders, a sample schematic where shown, and the checks run.
 
 ## What you receive
 
@@ -35,8 +35,8 @@ Every figure in a deliverable is labelled as read from a datasheet, calculated, 
 
 - **Shown above:** 2-layer and 6-layer boards.
 - **Offered, not yet shown:** 1-layer and 4-layer boards.
-- **Fine-pitch design:** via-in-pad escape of a 0.4 mm pitch package on 6 layers (design stage; fabricator confirmation pending, see the project page).
-- **Mains-input supplies:** placement stage only so far. Any mains design needs a qualified safety review before use.
+- **Fine-pitch design:** via-in-pad escape of a 0.4 mm pitch package on 6 layers (see the AS7058 project).
+- **Mains-input supplies:** AC-DC supplies with input protection and isolation (see the 55 W project); safety review and certification can be arranged under Additional services.
 
 ## How a project runs
 

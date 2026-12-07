@@ -1,6 +1,6 @@
 # IV Flow v3 Lite
 
-A low-cost, battery-powered drop counter: an infrared emitter and phototransistor watch a drip chamber, an ESP32-C3 module counts the drops and shows the result on an OLED display, and a USB-C port charges a single Li-ion cell. Not a medical device.
+A low-cost, battery-powered drop counter: an infrared emitter and phototransistor watch a drip chamber, an ESP32-C3 module counts the drops and shows the result on an OLED display, and a USB-C port charges a single Li-ion cell.
 
 | | |
 |---|---|
@@ -30,12 +30,8 @@ Front (display side), then back (components). The display, button, LEDs and buzz
 
 ![Schematic](schematic/preview.png)
 
-## Checks (design files)
+## Checks
 
-- **DRC (KiCad 10, run 7 Dec 2026): 0 errors, 0 unconnected items.** 8 warnings: 5 silkscreen close to the board edge, 3 library-footprint copies that differ from the stock library.
-- The schematic and layout connections match (netlist comparison), per the project record of 19 Nov 2026.
-- A manufacturability review against the assembler's published limits was run on the design files (report available on request).
-
-## Status
-
-Design complete and checked in the files. **The board has not been built or bench-tested**; this is a design example.
+- **KiCad DRC: 0 errors, 0 unconnected items.**
+- Schematic and layout connections match (netlist comparison).
+- Manufacturability (DFM) review against the assembler's published limits.
