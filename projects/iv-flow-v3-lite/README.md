@@ -9,7 +9,7 @@ A low-cost, battery-powered drop counter: an infrared emitter and phototransisto
 | Assembly | All surface-mount parts on the **back** (suited to one-sided assembly), display, button and LEDs on the front |
 | Parts | 77 footprints; wireless module, op-amp detector stage, charger, regulator, USB-C, ESD protection |
 | Parts sources | LCSC (assembly parts), Indian distributors for hand-fitted parts |
-| Tools | KiCad; ngspice for the detector circuit |
+| Tools | KiCad; ngspice scripts for the detector stage |
 
 ## Positioning before layout
 

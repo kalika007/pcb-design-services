@@ -1,6 +1,6 @@
 # 55 W mains-input LED power supply (placement stage)
 
-An offline (mains-input) supply for LED loads: about 55 W at 36 V from a 150-280 V AC input, built around a flyback transformer. This project was designed to a cost-first brief using common, locally buyable parts.
+An offline (mains-input) supply for LED loads: about 55 W at 36 V from a 150-280 V AC input. This project was designed to a cost-first brief using common, locally buyable parts.
 
 | | |
 |---|---|
